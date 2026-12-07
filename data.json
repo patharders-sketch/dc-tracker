@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04 08:13 EST",
- "updated_iso": "2026-12-04T08:13:18-05:00",
+ "updated": "2026-12-07 08:23 EST",
+ "updated_iso": "2026-12-07T08:23:04-05:00",
  "window_start": "2026-07-15",
  "deadline_iso": "2026-12-21T23:59:00-05:00",
  "milestones": [
@@ -211,12 +211,12 @@
    "app_type": "Early grading plan (by-right)",
    "app_number": "SPR2027-00055",
    "filed_date": "2026-08-13",
-   "status": "Pending",
+   "status": "Approved",
    "category": "By-right",
    "sources": [
     "https://egcss.pwcgov.org/SelfService#/home"
    ],
-   "notes": "An early grading plan, not a final site plan, so it probably does not by itself create Criterion 5 eligibility. Building plan BPR2027-00568 ('new 1-story commercial data center, Building 4', 13080 Rollins Ford Rd) was submitted 2026-09-28 and shows Awaiting Fees. Likely part of the existing Yondr/Aura Bristow campus (REZ2017-00023). GFA unknown. Verify.",
+   "notes": "An early grading plan, not a final site plan, so it probably does not by itself create Criterion 5 eligibility. Building plan BPR2027-00568 ('new 1-story commercial data center, Building 4', 13080 Rollins Ford Rd) was submitted 2026-09-28 and shows Awaiting Fees. Likely part of the existing Yondr/Aura Bristow campus (REZ2017-00023). GFA unknown. Verify. Status check 2026-12-07: ePortal CaseStatus changed from Pending to Approved.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/28f53da3-e3a6-4cbe-910c-3daa306d24ad",
    "excluded": true
   },
@@ -341,7 +341,7 @@
    "sources": [
     "https://egcss.pwcgov.org/SelfService#/home"
    ],
-   "notes": "filed_date = ePortal ApplyDate. Status Pending (not Awaiting Fees). Description: proposed two data center buildings and associated infrastructure. No published square footage, acreage, or applicant. Related SPR2027-00141 (9502 Hornbaker Rd, two data center buildings plus substation pad, submitted 2026-12-02) is in Draft status and not counted yet; recheck.",
+   "notes": "filed_date = ePortal ApplyDate. Status Pending (not Awaiting Fees). Description: proposed two data center buildings and associated infrastructure. No published square footage, acreage, or applicant. Related SPR2027-00141 (9502 Hornbaker Rd, two data center buildings plus substation pad, submitted 2026-12-02) changed from Draft to Denied as of the 2026-12-07 ePortal snapshot and is not counted.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/f8bd849d-3d89-4c87-91d9-ab899bc4facf",
    "excluded": false
   }
