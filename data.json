@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07 08:23 EST",
- "updated_iso": "2026-12-07T08:23:04-05:00",
+ "updated": "2026-12-09 08:19 EST",
+ "updated_iso": "2026-12-09T08:19:54-05:00",
  "window_start": "2026-07-15",
  "deadline_iso": "2026-12-21T23:59:00-05:00",
  "milestones": [
@@ -22,9 +22,9 @@
   }
  ],
  "stats": {
-  "filings": 10,
+  "filings": 12,
   "by_right": 7,
-  "legislative": 3,
+  "legislative": 5,
   "known_sqft": 10721929.0,
   "with_sqft": 7,
   "baseline_pending": 15,
@@ -343,6 +343,48 @@
    ],
    "notes": "filed_date = ePortal ApplyDate. Status Pending (not Awaiting Fees). Description: proposed two data center buildings and associated infrastructure. No published square footage, acreage, or applicant. Related SPR2027-00141 (9502 Hornbaker Rd, two data center buildings plus substation pad, submitted 2026-12-02) changed from Draft to Denied as of the 2026-12-07 ePortal snapshot and is not counted.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/f8bd849d-3d89-4c87-91d9-ab899bc4facf",
+   "excluded": false
+  },
+  {
+   "project": "Livingston Road Substation (NOVEC electric substation)",
+   "applicant": "NOVEC",
+   "location": "12299 Livingston Rd and 12249 Livingston Rd, Manassas (GPINs 7596-28-2556 and 7596-28-5096); Brentsville District; inside Data Center Overlay District; zoned M-1",
+   "district": "Brentsville",
+   "acreage": 13.93,
+   "sqft": null,
+   "mw": "300",
+   "app_type": "Public Facilities Review (electric substation)",
+   "app_number": "PFR2027-00006",
+   "filed_date": "2026-12-08",
+   "status": "Pending",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/plan/3820a2bd-0114-4de9-b918-0589586c4037",
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-08 11:45). Status Pending (not Awaiting Fees). Formal public facilities review, requested on behalf of NOVEC, the operator of the proposed substation. Application text: combined 13.93-acre subject property, zoned M-1; proposed electric utility substation will provide 300 MW to serve local data center loads, including the data center proposed on this parcel and the parcel to the west; a Dominion switching station is also proposed. Inside the Data Center Overlay District, Airport Safety Overlay District, and E-Commerce Overlay District. No published square footage. mw = 300 from the application text (substation capacity to serve data center loads, not a data-center building size).",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/3820a2bd-0114-4de9-b918-0589586c4037",
+   "excluded": false
+  },
+  {
+   "project": "Redstone Tech Park North Substation (NOVEC electric substation)",
+   "applicant": "NOVEC",
+   "location": "11501 University Blvd and 9341 Industrial Ct, Manassas (GPIN 7595-69-2565); Brentsville District; inside Data Center Opportunity Zone Overlay District; zoned M-1 and M/T",
+   "district": "Brentsville",
+   "acreage": 37.28,
+   "sqft": null,
+   "mw": "300",
+   "app_type": "Public Facilities Review (electric substation)",
+   "app_number": "PFR2027-00007",
+   "filed_date": "2026-12-08",
+   "status": "Pending",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/plan/3a7006a3-bc54-42cd-8e3d-b6fbc761cbf5",
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-08 13:51). Status Pending (not Awaiting Fees). Formal public facilities review, requested on behalf of NOVEC, the operator of the proposed substation. Application text: combined 37.28-acre subject property, zoned M-1 and M/T; 11501 University Blvd is vacant wooded land and 9341 Industrial Ct is a gravel vehicle-storage lot; both parcels are within the Data Center Opportunity Zone Overlay District (spelled 'Data Cener' in the ePortal text). Proposed electric utility substation will provide 300 MW to serve local data center loads, including the data center proposed on this parcel and the parcel to the west; a Dominion switching station is also proposed. No published square footage for this PFR. County GIS lists a planned building 'Redstone Tech Park North A' at GPIN 7595-69-2565 with 270,000 GFA sourced from Site Plan, and campus 'Redstone Tech Park North' planned GFA 1,262,501; those figures are not used as this filing's square footage. mw = 300 from the application text (substation capacity to serve data center loads, not a data-center building size).",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/3a7006a3-bc54-42cd-8e3d-b6fbc761cbf5",
    "excluded": false
   }
  ],
