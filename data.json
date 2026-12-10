@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10 08:16 EST",
- "updated_iso": "2026-12-10T08:16:27-05:00",
+ "updated": "2026-12-10 08:19 EST",
+ "updated_iso": "2026-12-10T08:19:43-05:00",
  "window_start": "2026-07-15",
  "deadline_iso": "2026-12-21T23:59:00-05:00",
  "milestones": [
@@ -22,11 +22,11 @@
   }
  ],
  "stats": {
-  "filings": 12,
-  "by_right": 7,
-  "legislative": 5,
-  "known_sqft": 10721929.0,
-  "with_sqft": 7,
+  "filings": 15,
+  "by_right": 9,
+  "legislative": 6,
+  "known_sqft": 10871929.0,
+  "with_sqft": 8,
   "baseline_pending": 15,
   "baseline_sqft": 37632402,
   "baseline_void": 3
@@ -385,6 +385,66 @@
    ],
    "notes": "filed_date = ePortal ApplyDate (2026-12-08 13:51). Status Pending (not Awaiting Fees). Formal public facilities review, requested on behalf of NOVEC, the operator of the proposed substation. Application text: combined 37.28-acre subject property, zoned M-1 and M/T; 11501 University Blvd is vacant wooded land and 9341 Industrial Ct is a gravel vehicle-storage lot; both parcels are within the Data Center Opportunity Zone Overlay District (spelled 'Data Cener' in the ePortal text). Proposed electric utility substation will provide 300 MW to serve local data center loads, including the data center proposed on this parcel and the parcel to the west; a Dominion switching station is also proposed. No published square footage for this PFR. County GIS lists a planned building 'Redstone Tech Park North A' at GPIN 7595-69-2565 with 270,000 GFA sourced from Site Plan, and campus 'Redstone Tech Park North' planned GFA 1,262,501; those figures are not used as this filing's square footage. mw = 300 from the application text (substation capacity to serve data center loads, not a data-center building size).",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/3a7006a3-bc54-42cd-8e3d-b6fbc761cbf5",
+   "excluded": false
+  },
+  {
+   "project": "Project Thunderball (data center overlay site plan)",
+   "applicant": "",
+   "location": "7505 Mason King Ct, Manassas, VA 20109",
+   "district": "",
+   "acreage": null,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Final site plan (by-right)",
+   "app_number": "SPR2027-00144",
+   "filed_date": "2026-12-04",
+   "status": "Pending",
+   "category": "By-right",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "ePortal: 'Data Center Overlay District Site Plan Submittal'. Status moved Awaiting Fees -> Pending. Square footage not published.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/d47485b3-b772-45ef-b7e6-19c3202e001f",
+   "excluded": false
+  },
+  {
+   "project": "Redstone Tech Park South (two data center buildings)",
+   "applicant": "",
+   "location": "9502 Hornbaker Rd, Manassas, VA 20109",
+   "district": "",
+   "acreage": null,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Final site plan (by-right)",
+   "app_number": "SPR2027-00141",
+   "filed_date": "2026-12-02",
+   "status": "Pending",
+   "category": "By-right",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "ePortal: two data center buildings, one gravel pad for future substation. Status moved Awaiting Fees -> Pending. Square footage not published.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/137dbe94-4b1f-48ea-a51c-cf63b855d792",
+   "excluded": false
+  },
+  {
+   "project": "8312 Bethlehem Road Rezoning (data center)",
+   "applicant": "",
+   "location": "8306 Bethlehem Rd, Manassas, VA 20109 (GPIN 7596-77-1665)",
+   "district": "",
+   "acreage": 4.8873,
+   "sqft": 150000.0,
+   "mw": null,
+   "app_type": "Rezoning - Mixed Use (A-1/M-2 to M-2 for data center building)",
+   "app_number": "REZ2027-00018",
+   "filed_date": "2026-12-09",
+   "status": "Pending",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "Application text: 150k sf data center building to be incorporated into adjacent data center campus.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/1b388c5e-6098-47a5-a3d0-f9476316ddf8",
    "excluded": false
   }
  ],
