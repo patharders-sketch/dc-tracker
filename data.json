@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 08:18 EST",
- "updated_iso": "2026-12-14T08:18:01-05:00",
+ "updated": "2026-12-14 08:38 EST",
+ "updated_iso": "2026-12-14T08:38:48-05:00",
  "window_start": "2026-07-15",
  "deadline_iso": "2026-12-21T23:59:00-05:00",
  "milestones": [
@@ -22,9 +22,9 @@
   }
  ],
  "stats": {
-  "filings": 17,
+  "filings": 18,
   "by_right": 10,
-  "legislative": 7,
+  "legislative": 8,
   "known_sqft": 10871929.0,
   "with_sqft": 8,
   "baseline_pending": 15,
@@ -485,6 +485,26 @@
    ],
    "notes": "filed_date = ePortal ApplyDate (2026-12-11 09:39). Status Pending. Application says the substation will provide 300 MW to serve local data center loads, including the two data centers proposed on the parcels to the north and east. Added 2026-12-14. Square footage not published.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/e595c61f-fb3e-4a23-a25b-4fdcbc001e2e",
+   "excluded": false
+  },
+  {
+   "project": "Airman Avenue Substation (electric substation)",
+   "applicant": "",
+   "location": "10850 Airman Ave, Manassas, VA 20110 (GPIN 7694-97-1613), NE of Clover Hill Rd and Harry J. Parrish Blvd; Coles District; inside data center overlay, CloudHQ Airman Ave corridor",
+   "district": "Coles",
+   "acreage": null,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Public Facilities Review (electric substation)",
+   "app_number": "PFR2027-00009",
+   "filed_date": "2026-12-11",
+   "status": "Pending",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-11 17:01). Status Pending. Application text does not mention data centers; counted per Patrick (2026-12-14) because it is a substation serving data centers (parcel inside the overlay on the CloudHQ Airman Ave corridor). Applicant and square footage not published. Added 2026-12-14.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/04cad487-9edb-4c71-a3b8-36f3235f7644",
    "excluded": false
   }
  ],
