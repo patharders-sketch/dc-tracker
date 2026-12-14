@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14 08:12 EST",
- "updated_iso": "2026-12-14T08:12:48-05:00",
+ "updated": "2026-12-14 08:14 EST",
+ "updated_iso": "2026-12-14T08:14:42-05:00",
  "window_start": "2026-07-15",
  "deadline_iso": "2026-12-21T23:59:00-05:00",
  "milestones": [
@@ -22,9 +22,9 @@
   }
  ],
  "stats": {
-  "filings": 15,
+  "filings": 16,
   "by_right": 9,
-  "legislative": 6,
+  "legislative": 7,
   "known_sqft": 10871929.0,
   "with_sqft": 8,
   "baseline_pending": 15,
@@ -445,6 +445,46 @@
    ],
    "notes": "Application text: 150k sf data center building to be incorporated into adjacent data center campus.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/1b388c5e-6098-47a5-a3d0-f9476316ddf8",
+   "excluded": false
+  },
+  {
+   "project": "Bethlehem Road Redevelopment (4 data center bldgs)",
+   "applicant": "",
+   "location": "8170 Bethlehem Rd, Manassas, VA 20109 (GPIN 7596-58-8732)",
+   "district": "",
+   "acreage": null,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Final site plan (by-right)",
+   "app_number": "SPR2027-00150",
+   "filed_date": "2026-12-10",
+   "status": "Draft",
+   "category": "By-right",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "ePortal: redevelopment of existing data center campus; construction of 4 data center buildings. Status Draft (may not be fully submitted). Square footage not published. Added 2026-12-14. Kept excluded while Draft, per the counting rule; recheck each run.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/39ea7fd3-04c0-40b7-b9c2-c61a34837988",
+   "excluded": true
+  },
+  {
+   "project": "Redstone Tech Park South Substation (NOVEC electric substation)",
+   "applicant": "NOVEC",
+   "location": "11145 Industrial Rd, Manassas, VA 20109 (GPIN 7595-68-2847); inside Data Center Opportunity Zone Overlay District",
+   "district": "",
+   "acreage": 24.02,
+   "sqft": null,
+   "mw": "300",
+   "app_type": "Public Facilities Review (electric substation)",
+   "app_number": "PFR2027-00008",
+   "filed_date": "2026-12-11",
+   "status": "Pending",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-11 09:39). Status Pending. Application says the substation will provide 300 MW to serve local data center loads, including the two data centers proposed on the parcels to the north and east. Added 2026-12-14. Square footage not published.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/e595c61f-fb3e-4a23-a25b-4fdcbc001e2e",
    "excluded": false
   }
  ],
