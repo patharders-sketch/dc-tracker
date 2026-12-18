@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 08:14 EST",
- "updated_iso": "2026-12-18T08:14:27-05:00",
+ "updated": "2026-12-18 08:16 EST",
+ "updated_iso": "2026-12-18T08:16:12-05:00",
  "window_start": "2026-07-15",
  "deadline_iso": "2026-12-21T23:59:00-05:00",
  "milestones": [
@@ -22,8 +22,8 @@
   }
  ],
  "stats": {
-  "filings": 18,
-  "by_right": 10,
+  "filings": 19,
+  "by_right": 11,
   "legislative": 8,
   "known_sqft": 10871929.0,
   "with_sqft": 8,
@@ -458,14 +458,14 @@
    "app_type": "Final site plan (by-right)",
    "app_number": "SPR2027-00150",
    "filed_date": "2026-12-10",
-   "status": "Draft",
+   "status": "Pending",
    "category": "By-right",
    "sources": [
     "https://egcss.pwcgov.org/SelfService#/home"
    ],
-   "notes": "ePortal: redevelopment of existing data center campus; construction of 4 data center buildings. Status Draft (may not be fully submitted). Square footage not published. Added 2026-12-14. Kept excluded while Draft, per the counting rule; recheck each run.",
+   "notes": "ePortal: redevelopment of existing data center campus; construction of 4 data center buildings. filed_date = ePortal ApplyDate (2026-12-10 18:02). Status history: Draft (2026-12-11 and 2026-12-14 snapshots), QC Denied (2026-12-15 and 2026-12-16), Awaiting Fees (2026-12-17), Pending (2026-12-18 snapshot). Counted 2026-12-18 after status moved Awaiting Fees -> Pending, same rule as Wellington Glen Phase 3. Square footage not published. County GIS campus Amazon Bethlehem Technology Park (same GPIN 7596-58-8732) changed Completed -> Planned on 2026-12-17 and PlannedGFA from 740,000 to 1,095,183; that campus figure is not used as this filing's square footage. No earlier final site plan for this redevelopment appears in the ePortal snapshots.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/39ea7fd3-04c0-40b7-b9c2-c61a34837988",
-   "excluded": true
+   "excluded": false
   },
   {
    "project": "Redstone Tech Park South Substation (NOVEC electric substation)",
