@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18 08:16 EST",
- "updated_iso": "2026-12-18T08:16:12-05:00",
+ "updated": "2026-12-21 08:14 EST",
+ "updated_iso": "2026-12-21T08:14:57-05:00",
  "window_start": "2026-07-15",
  "deadline_iso": "2026-12-21T23:59:00-05:00",
  "milestones": [
@@ -22,8 +22,8 @@
   }
  ],
  "stats": {
-  "filings": 19,
-  "by_right": 11,
+  "filings": 20,
+  "by_right": 12,
   "legislative": 8,
   "known_sqft": 10871929.0,
   "with_sqft": 8,
@@ -65,7 +65,7 @@
    "app_type": "Public Facilities Review (electric substation)",
    "app_number": "PFR2026-00005",
    "filed_date": "2025-09-10",
-   "status": "PC Scheduled",
+   "status": "Approved",
    "category": "Legislative / substation",
    "sources": [
     "https://gisweb.pwcva.gov/arcgis/rest/services/CountyMapper/LandDevelopment/MapServer/2"
@@ -149,12 +149,12 @@
    "app_type": "Final site plan (by-right)",
    "app_number": "SPR2027-00035",
    "filed_date": "2026-07-31",
-   "status": "Pending",
+   "status": "Awaiting Fees",
    "category": "By-right",
    "sources": [
     "https://egcss.pwcgov.org/SelfService#/home"
    ],
-   "notes": "Redevelops an existing data center campus (county GIS lists 7056 Wellington Rd as Amazon AWS IAD 73/74, 23.5 ac, under REZ1989-0069). New GFA is not published and the owner/applicant is unconfirmed. Site acreage left blank.",
+   "notes": "Redevelops an existing data center campus (county GIS lists 7056 Wellington Rd as Amazon AWS IAD 73/74, 23.5 ac, under REZ1989-0069). New GFA is not published and the owner/applicant is unconfirmed. Site acreage left blank. Status check 2026-12-21 (weekly run): ePortal CaseStatus changed from Pending (2026-12-15 snapshots) to Awaiting Fees (2026-12-16, 2026-12-18 and 2026-12-21 snapshots). Still counted; it was Pending when the tracker was built on 2026-10-09.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/481984cc-ecd7-4fb7-b325-e972e821716e",
    "excluded": false
   },
@@ -438,12 +438,12 @@
    "app_type": "Rezoning - Mixed Use (A-1/M-2 to M-2 for data center building)",
    "app_number": "REZ2027-00018",
    "filed_date": "2026-12-09",
-   "status": "Pending",
+   "status": "Under Review",
    "category": "Legislative / substation",
    "sources": [
     "https://egcss.pwcgov.org/SelfService#/home"
    ],
-   "notes": "Application text: 150k sf data center building to be incorporated into adjacent data center campus.",
+   "notes": "Application text: 150k sf data center building to be incorporated into adjacent data center campus. Status check 2026-12-21: ePortal CaseStatus is Under Review (since the 2026-12-15 snapshots). Still counted.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/1b388c5e-6098-47a5-a3d0-f9476316ddf8",
    "excluded": false
   },
@@ -505,6 +505,27 @@
    ],
    "notes": "filed_date = ePortal ApplyDate (2026-12-11 17:01). Status Pending. Application text does not mention data centers; counted per Patrick (2026-12-14) because it is a substation serving data centers (parcel inside the overlay on the CloudHQ Airman Ave corridor). Applicant and square footage not published. Added 2026-12-14.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/04cad487-9edb-4c71-a3b8-36f3235f7644",
+   "excluded": false
+  },
+  {
+   "project": "Freedom I-66 Business Park (3 data centers)",
+   "applicant": "",
+   "location": "7325 Groveton Rd, Manassas, VA 20109 (GPIN 7597-44-2466.01)",
+   "district": "",
+   "acreage": 7.62,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Final site plan (by-right)",
+   "app_number": "SPR2027-00157",
+   "filed_date": "2026-12-16",
+   "status": "Pending",
+   "category": "By-right",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/home",
+    "https://gisweb.pwcva.gov/arcgis/rest/services/Planning/Zoning/MapServer/7"
+   ],
+   "notes": "ePortal: FREEDOM I-66 BUSINESS PARK - Proposing 3 Data Centers and associated infrastructure. filed_date = ePortal ApplyDate (2026-12-16 10:55). Status history: Draft (2026-12-17 and 2026-12-18 snapshots), Pending (2026-12-21 snapshot). Counted 2026-12-21 after status moved Draft -> Pending, same rule as Bethlehem Road Redevelopment and Wellington Glen Phase 3. County parcel record: owner Freedom 66 Phase 1 LLC, 7.62 acres. Parcel intersects the county Data Center Opportunity Zone overlay layer (Planning/Zoning MapServer/7); zoned M/T and M-1. Square footage not published; no county GIS building or campus record found for this GPIN or address. Added 2026-12-21.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/001bb65b-0235-463b-8579-463a582aeb20",
    "excluded": false
   }
  ],
