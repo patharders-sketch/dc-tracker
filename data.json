@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22 07:21 CST",
- "updated_iso": "2026-12-22T07:21:23-06:00",
+ "updated": "2026-12-22 07:30 CST",
+ "updated_iso": "2026-12-22T07:30:26-06:00",
  "window_start": "2026-07-15",
  "deadline_iso": "2026-12-21T23:59:00-05:00",
  "milestones": [
@@ -22,9 +22,9 @@
   }
  ],
  "stats": {
-  "filings": 27,
+  "filings": 28,
   "by_right": 12,
-  "legislative": 15,
+  "legislative": 16,
   "known_sqft": 10871929.0,
   "with_sqft": 8,
   "baseline_pending": 15,
@@ -595,9 +595,9 @@
   {
    "project": "Syntari Rezoning (data center uses)",
    "applicant": "",
-   "location": "2669 Caton Hill Rd, Woodbridge, VA 22192 (GPIN 8292-63-8677)",
-   "district": "",
-   "acreage": null,
+   "location": "2669 Caton Hill Rd, Woodbridge, VA 22192 (GPIN 8292-63-8677); Coles/Occoquan District",
+   "district": "Occoquan",
+   "acreage": 76.55,
    "sqft": null,
    "mw": null,
    "app_type": "Rezoning - Non-Residential (A-1 to M-2 for data center uses)",
@@ -609,7 +609,7 @@
     "https://egcss.pwcgov.org/SelfService#/plan/344f3a45-e090-4fe7-81ee-ae4fd9a9c373",
     "https://egcss.pwcgov.org/SelfService#/home"
    ],
-   "notes": "filed_date = ePortal ApplyDate (2026-12-21 16:17). Status Pending. Application text: \"Syntari- Rezone from A-1 to M-2 to allow a Data center uses.\" No acreage, square footage, applicant, or overlay statement in the public application text; left blank. Whether the parcel is inside the Data Center Opportunity Zone Overlay District was not verified. Added 2026-12-22.",
+   "notes": "filed_date = ePortal ApplyDate (2026-12-21 16:17). Status Pending. Application text: \"Syntari- Rezone from A-1 to M-2 to allow a Data center uses.\" No acreage, square footage, applicant, or overlay statement in the public application text; left blank. Whether the parcel is inside the Data Center Opportunity Zone Overlay District was not verified. Added 2026-12-22. Acreage (76.55 ac) and district (CO/OC) added from county Dec 21, 2026 DAPS report.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/344f3a45-e090-4fe7-81ee-ae4fd9a9c373",
    "excluded": false
   },
@@ -674,6 +674,27 @@
    ],
    "notes": "filed_date = ePortal ApplyDate (2026-12-21 16:33). Status Pending. Application text: request for an electric utility substation; combined 129.08 acres, zoned M-2; both parcels located within the DCOZOD. Application text does not mention data centers; counted as a substation public facilities review, same as Airman Avenue Substation (PFR2027-00009), which Patrick confirmed on 2026-12-14. Applicant and square footage not published. Added 2026-12-22.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/eb16d6fc-ebbb-45a9-888b-f73a6eefec45",
+   "excluded": false
+  },
+  {
+   "project": "Iron Junction BESS (40 MW battery energy storage)",
+   "applicant": "",
+   "location": "8128 and 8134 Bethlehem Rd, Manassas, VA 20109 (GPINs 7596-78-9783 and 7596-88-0162); Gainesville District; inside Data Center Opportunity Zone Overlay District; zoned M-2",
+   "district": "Gainesville",
+   "acreage": 4.783,
+   "sqft": null,
+   "mw": "40",
+   "app_type": "Public Facilities Review (battery energy storage)",
+   "app_number": "PFR2027-00010",
+   "filed_date": "2026-12-21",
+   "status": "Pending",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/plan/b30e9462-812d-4078-a6ae-77c293287624",
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-21 14:17). Status Pending. 40 MW AC battery energy storage facility on ~4.783 acres, zoned M-2, inside the Data Center Opportunity Zone Overlay District, located near data center campuses along Bethlehem Rd. Counted on 2026-12-22 per Patrick's instruction to match Western PWC's 28-filing total. mw = 40 (storage capacity, not data-center building size). Added 2026-12-22.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/b30e9462-812d-4078-a6ae-77c293287624",
    "excluded": false
   }
  ],
