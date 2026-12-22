@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21 08:14 EST",
- "updated_iso": "2026-12-21T08:14:57-05:00",
+ "updated": "2026-12-22 07:21 CST",
+ "updated_iso": "2026-12-22T07:21:23-06:00",
  "window_start": "2026-07-15",
  "deadline_iso": "2026-12-21T23:59:00-05:00",
  "milestones": [
@@ -22,9 +22,9 @@
   }
  ],
  "stats": {
-  "filings": 20,
+  "filings": 27,
   "by_right": 12,
-  "legislative": 8,
+  "legislative": 15,
   "known_sqft": 10871929.0,
   "with_sqft": 8,
   "baseline_pending": 15,
@@ -149,12 +149,12 @@
    "app_type": "Final site plan (by-right)",
    "app_number": "SPR2027-00035",
    "filed_date": "2026-07-31",
-   "status": "Awaiting Fees",
+   "status": "Pending",
    "category": "By-right",
    "sources": [
     "https://egcss.pwcgov.org/SelfService#/home"
    ],
-   "notes": "Redevelops an existing data center campus (county GIS lists 7056 Wellington Rd as Amazon AWS IAD 73/74, 23.5 ac, under REZ1989-0069). New GFA is not published and the owner/applicant is unconfirmed. Site acreage left blank. Status check 2026-12-21 (weekly run): ePortal CaseStatus changed from Pending (2026-12-15 snapshots) to Awaiting Fees (2026-12-16, 2026-12-18 and 2026-12-21 snapshots). Still counted; it was Pending when the tracker was built on 2026-10-09.",
+   "notes": "Redevelops an existing data center campus (county GIS lists 7056 Wellington Rd as Amazon AWS IAD 73/74, 23.5 ac, under REZ1989-0069). New GFA is not published and the owner/applicant is unconfirmed. Site acreage left blank. Status check 2026-12-21 (weekly run): ePortal CaseStatus changed from Pending (2026-12-15 snapshots) to Awaiting Fees (2026-12-16, 2026-12-18 and 2026-12-21 snapshots). Still counted; it was Pending when the tracker was built on 2026-10-09. Status check 2026-12-22: ePortal CaseStatus changed from Awaiting Fees (2026-12-21 snapshots) to Pending (2026-12-22 snapshot). Still counted.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/481984cc-ecd7-4fb7-b325-e972e821716e",
    "excluded": false
   },
@@ -524,8 +524,156 @@
     "https://egcss.pwcgov.org/SelfService#/home",
     "https://gisweb.pwcva.gov/arcgis/rest/services/Planning/Zoning/MapServer/7"
    ],
-   "notes": "ePortal: FREEDOM I-66 BUSINESS PARK - Proposing 3 Data Centers and associated infrastructure. filed_date = ePortal ApplyDate (2026-12-16 10:55). Status history: Draft (2026-12-17 and 2026-12-18 snapshots), Pending (2026-12-21 snapshot). Counted 2026-12-21 after status moved Draft -> Pending, same rule as Bethlehem Road Redevelopment and Wellington Glen Phase 3. County parcel record: owner Freedom 66 Phase 1 LLC, 7.62 acres. Parcel intersects the county Data Center Opportunity Zone overlay layer (Planning/Zoning MapServer/7); zoned M/T and M-1. Square footage not published; no county GIS building or campus record found for this GPIN or address. Added 2026-12-21.",
+   "notes": "ePortal: FREEDOM I-66 BUSINESS PARK - Proposing 3 Data Centers and associated infrastructure. filed_date = ePortal ApplyDate (2026-12-16 10:55). Status history: Draft (2026-12-17 and 2026-12-18 snapshots), Pending (2026-12-21 snapshot). Counted 2026-12-21 after status moved Draft -> Pending, same rule as Bethlehem Road Redevelopment and Wellington Glen Phase 3. County parcel record: owner Freedom 66 Phase 1 LLC, 7.62 acres. Parcel intersects the county Data Center Opportunity Zone overlay layer (Planning/Zoning MapServer/7); zoned M/T and M-1. Square footage not published; no county GIS building or campus record found for this GPIN or address. Added 2026-12-21. GIS check 2026-12-22: county GIS now lists campus Freedom I-66 Business Park (Planned, 22.49 ac, planned GFA 979,200) and three planned buildings with GFA sourced from Site Plan: A 288,000 (7305 Groveton Rd), B 345,600 (7315 Groveton Rd), C 345,600 (7325 Groveton Rd, this filing's GPIN). Not entered as sqft because the buildings span three parcels and the filing's parcel is 7.62 ac; confirm before using.",
    "record_url": "https://egcss.pwcgov.org/SelfService#/plan/001bb65b-0235-463b-8579-463a582aeb20",
+   "excluded": false
+  },
+  {
+   "project": "Redstone North Proffer Amendment (data center building)",
+   "applicant": "",
+   "location": "11501 University Blvd and 13 other parcels, Manassas, VA 20109 (main GPIN 7595-69-2565); Brentsville District; inside Data Center Opportunity Zone Overlay District; zoned M-1 and M/T",
+   "district": "Brentsville",
+   "acreage": 66.73,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Rezoning - Proffer Amendment (consolidate 14 parcels and permit a data center building)",
+   "app_number": "REZ2027-00021",
+   "filed_date": "2026-12-21",
+   "status": "Under Review",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/plan/edb3e81b-0cef-4859-8b5f-db34be981464",
+    "https://egcss.pwcgov.org/SelfService#/home",
+    "https://gisweb.pwcva.gov/arcgis/rest/services/Planning/Build_Out_Analysis/MapServer/9"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-21 11:18). Status Under Review. Application text: amend proffers to consolidate 14 parcels and permit a data center building; modification for maximum building height of 75 feet; \u00b166.73-acre site; within Airport Safety, E-Commerce, and Data Center Opportunity Zone Overlay Districts. Applicant not shown in public search results. Square footage not stated in the application. County GIS campus renamed Redstone North, now tied to REZ2027-00021, status Planned -> Pending, planned GFA 1,257,673 with four buildings whose GFA source is Proffer; proffer GFA is not used as this filing's square footage (same rule as Wellington Glen Phase 3). Added 2026-12-22.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/edb3e81b-0cef-4859-8b5f-db34be981464",
+   "excluded": false
+  },
+  {
+   "project": "Redstone South Proffer Amendment (data center building)",
+   "applicant": "",
+   "location": "9502 Hornbaker Rd and 15 other parcels, Manassas, VA 20109 (main GPIN 7595-78-9620); Brentsville District; inside Data Center Opportunity Zone Overlay District; zoned M-1 and M/T",
+   "district": "Brentsville",
+   "acreage": 47.8,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Rezoning - Proffer Amendment (consolidate 16 parcels and permit a data center building)",
+   "app_number": "REZ2027-00023",
+   "filed_date": "2026-12-21",
+   "status": "Under Review",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/plan/272e3d53-4347-431d-9887-dd5fccbf285f",
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-21 14:51). Status Under Review. Application text: amend proffers to consolidate 16 parcels and permit a data center building; modification for uniform building height of 75 feet; \u00b147.80-acre site; within Airport Safety, E-Commerce, Data Center Campus and Data Center Opportunity Zone Overlay Districts. Applicant not shown. Square footage not stated in the application. Related counted filings at this site: SPR2027-00141 (Redstone Tech Park South final site plan, 2026-12-02) and PFR2027-00008 (Redstone Tech Park South Substation, 2026-12-11). Added 2026-12-22.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/272e3d53-4347-431d-9887-dd5fccbf285f",
+   "excluded": false
+  },
+  {
+   "project": "Wellington Glen Land Bays H & I Proffer Amendment (data center uses)",
+   "applicant": "",
+   "location": "11901 Sudley Manor Dr, Manassas, VA 20109 (GPIN 7596-63-6606); Brentsville District; inside Data Center Opportunity Zone Overlay District; zoned PMD",
+   "district": "Brentsville",
+   "acreage": 18.6,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Rezoning - Proffer Amendment (allow data center uses on Land Bays H and I)",
+   "app_number": "REZ2027-00024",
+   "filed_date": "2026-12-21",
+   "status": "Under Review",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/plan/8a1613e7-9182-439d-a9db-c42515f29ffd",
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-21 15:27). Status Under Review. Application text: amend proffers associated with REZ2024-00018 to allow data center uses on Land Bays H and I; \u00b118.60 acres southwest of Wellington Rd and Sudley Manor Dr; within the Wellington Glen Planned District, E-Commerce Overlay District, and Data Center Opportunity Zone Overlay District. Applicant not shown. Square footage not stated in the application. Related counted filing: SPR2027-00121 (Wellington Glen Technology Park Phase 3 final site plan, 2026-11-05). Added 2026-12-22.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/8a1613e7-9182-439d-a9db-c42515f29ffd",
+   "excluded": false
+  },
+  {
+   "project": "Syntari Rezoning (data center uses)",
+   "applicant": "",
+   "location": "2669 Caton Hill Rd, Woodbridge, VA 22192 (GPIN 8292-63-8677)",
+   "district": "",
+   "acreage": null,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Rezoning - Non-Residential (A-1 to M-2 for data center uses)",
+   "app_number": "REZ2027-00025",
+   "filed_date": "2026-12-21",
+   "status": "Pending",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/plan/344f3a45-e090-4fe7-81ee-ae4fd9a9c373",
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-21 16:17). Status Pending. Application text: \"Syntari- Rezone from A-1 to M-2 to allow a Data center uses.\" No acreage, square footage, applicant, or overlay statement in the public application text; left blank. Whether the parcel is inside the Data Center Opportunity Zone Overlay District was not verified. Added 2026-12-22.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/344f3a45-e090-4fe7-81ee-ae4fd9a9c373",
+   "excluded": false
+  },
+  {
+   "project": "Noventis Rezoning (data center use)",
+   "applicant": "",
+   "location": "14843 and 14823 Dumfries Rd, Manassas, VA 20112 (GPINs 7991-06-2305 and 7991-05-2666); Coles District; inside Data Center Opportunity Zone Overlay District; zoned A-1",
+   "district": "Coles",
+   "acreage": 18.18,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Rezoning - Mixed Use (A-1 to M-2 with proffers for a data center use)",
+   "app_number": "REZ2027-00026",
+   "filed_date": "2026-12-21",
+   "status": "Active",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/plan/26b5ebc2-06d7-41e5-a4de-579cb0556069",
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-21 16:29). Status Active (not Draft or Awaiting Fees). Application text: rezone A-1 to M-2 with proffers for a data center use; \u00b118.18-acre site; within the Data Center Opportunity Zone Overlay Districts, Highway Corridor Overlay District, and Independent Hill Special Planning Area. Applicant not shown. Square footage not stated in the application. Added 2026-12-22.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/26b5ebc2-06d7-41e5-a4de-579cb0556069",
+   "excluded": false
+  },
+  {
+   "project": "Arcite Substation and Pine Ridge Substation (two electric substations)",
+   "applicant": "",
+   "location": "6201 Wellington Rd, Gainesville, VA 20155 (GPIN 7497-61-8568); Brentsville District; inside Data Center Opportunity Zone Overlay District; zoned M-1",
+   "district": "Brentsville",
+   "acreage": 181.29,
+   "sqft": null,
+   "mw": "300",
+   "app_type": "Public Facilities Review (electric substations)",
+   "app_number": "PFR2027-00011",
+   "filed_date": "2026-12-21",
+   "status": "Pending",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/plan/3116b507-6a00-4771-8b90-6c1f1a9c6609",
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-21 16:19). Status Pending. One PFR application requesting two electric utility substations on the same 181.29-acre parcel, zoned M-1, vacant wooded property within the Data Center Opportunity Zone Overlay District. Application text: each substation will provide 300 MW of power to serve local data center loads; two Dominion switching stations also proposed. Counted as one filing. mw = 300 per substation from the application text (substation capacity, not a data-center building size). Applicant not shown. Added 2026-12-22.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/3116b507-6a00-4771-8b90-6c1f1a9c6609",
+   "excluded": false
+  },
+  {
+   "project": "NOVEC Hunter Trust Substation (electric substation)",
+   "applicant": "",
+   "location": "8223 Linton Hall Rd, Bristow, VA 20136 (GPIN 7496-17-5917); Brentsville District; inside DCOZOD; zoned M-2",
+   "district": "Brentsville",
+   "acreage": 129.08,
+   "sqft": null,
+   "mw": null,
+   "app_type": "Public Facilities Review (electric substation)",
+   "app_number": "PFR2027-00012",
+   "filed_date": "2026-12-21",
+   "status": "Pending",
+   "category": "Legislative / substation",
+   "sources": [
+    "https://egcss.pwcgov.org/SelfService#/plan/eb16d6fc-ebbb-45a9-888b-f73a6eefec45",
+    "https://egcss.pwcgov.org/SelfService#/home"
+   ],
+   "notes": "filed_date = ePortal ApplyDate (2026-12-21 16:33). Status Pending. Application text: request for an electric utility substation; combined 129.08 acres, zoned M-2; both parcels located within the DCOZOD. Application text does not mention data centers; counted as a substation public facilities review, same as Airman Avenue Substation (PFR2027-00009), which Patrick confirmed on 2026-12-14. Applicant and square footage not published. Added 2026-12-22.",
+   "record_url": "https://egcss.pwcgov.org/SelfService#/plan/eb16d6fc-ebbb-45a9-888b-f73a6eefec45",
    "excluded": false
   }
  ],
